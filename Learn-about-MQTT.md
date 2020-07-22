@@ -1,0 +1,3 @@
+- https://www.hivemq.com/blog/mqtt-essentials-part-5-mqtt-topics-best-practices
+- https://www.hivemq.com/blog/mqtt-essentials-part-3-client-broker-connection-establishment
+- https://www.hivemq.com/blog/mqtt-client-library-paho-python :heart: 
