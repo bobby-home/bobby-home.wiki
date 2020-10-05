@@ -1,0 +1,1 @@
+- [Create object with many to many relationship](https://stackoverflow.com/a/6996358). The thread also talks about performance with some really nice comparisons. 
