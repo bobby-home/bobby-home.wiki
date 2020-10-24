@@ -1,1 +1,1 @@
-- To design URL, [you have to read this.](https://www.w3.org/Provider/Style/URI).
+- To design URL, [you have to read this.](https://www.w3.org/Provider/Style/URI) and of course [the django documentation.](https://docs.djangoproject.com/en/3.1/topics/http/urls/)
