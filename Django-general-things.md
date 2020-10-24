@@ -1,0 +1,1 @@
+- [only one row can be created, otherwise: IntegrityError is raised. How to do this.](https://books.agiliq.com/projects/django-orm-cookbook/en/latest/singleton.html)
